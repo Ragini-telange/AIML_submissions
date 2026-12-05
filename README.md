@@ -36,7 +36,7 @@ AIML_Submissions
 
 # 📝 Internal Assessments (IA)
 
-## 🎯 IA 1: PEAS Analysis
+## 🎯 IA 1 : PEAS Analysis
 
 ### Problem Statement
 Application of the PEAS (Performance Measure, Environment, Actuators, Sensors) framework to analyze intelligent agent systems.
