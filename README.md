@@ -52,7 +52,7 @@ Developed a detailed PEAS description for intelligent systems and analyzed agent
 
 ---
 
-## ⚙️ IA 2: Feature Engineering
+## ⚙️ IA 2 : Feature Engineering
 
 ### Problem Statement
 Data preprocessing and feature transformation techniques used in Machine Learning.
